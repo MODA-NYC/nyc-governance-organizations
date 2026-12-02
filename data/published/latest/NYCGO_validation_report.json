@@ -1,18 +1,18 @@
 {
   "validation_report_version": "1.0.0",
-  "generated_at": "2026-10-06T15:30:43.518834+00:00",
+  "generated_at": "2026-12-02T18:50:45.852820+00:00",
   "dataset": {
     "name": "nycgo_golden_dataset",
     "title": "NYC Governance Organizations Golden Dataset",
     "schema_version": "1.8.0",
     "schema_hash": "618130b0e233",
-    "version": "v1.8.49"
+    "version": "v1.8.50"
   },
   "asset": {
-    "filename": "NYCGO_golden_dataset_v1.8.49.csv",
-    "filepath": "data/published/latest/NYCGO_golden_dataset_v1.8.49.csv",
-    "sha256": "c9deb5a45f00aedcba6b4ed14a89f4742cff9004c3ac9225a99670fce2ffbb1e",
-    "size_bytes": 227918,
+    "filename": "NYCGO_golden_dataset_v1.8.50.csv",
+    "filepath": "data/published/latest/NYCGO_golden_dataset_v1.8.50.csv",
+    "sha256": "2b1b085ba5b6d94a3216d85f968e74664a3aa7f51e81e681d6b700427a97b299",
+    "size_bytes": 227914,
     "row_count": 445,
     "column_count": 38
   },
